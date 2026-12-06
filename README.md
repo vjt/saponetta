@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo-512.png" width="128" height="128" alt="saponetta logo: a bar of soap with a waveform, radio waves and bubbles"></p>
+
 # saponetta
 
 **Status: design stage, nothing implemented yet.** This README and the documents in [`docs/`](docs/) describe
